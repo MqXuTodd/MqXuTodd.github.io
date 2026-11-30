@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Mengqing Xu — M.Sc. student in Computer Science at SUSTech. Runtime analysis of randomized search heuristics, evolutionary algorithms, and hyper-heuristics.">
 <title>Mengqing Xu</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23008080'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23ffffff'%3EMX%3C/text%3E%3C/svg%3E">
 
 <style>
   :root{
@@ -116,6 +117,8 @@
     color: var(--fg-muted);
     font-size: .9rem;
     margin-top: 34px;
+    padding-top: 16px;
+    border-top: 1px solid #e6e6e6;
   }
   footer a{ color: var(--accent-dark); }
 
@@ -136,6 +139,12 @@
     header{ flex-direction: column; text-align: center; gap: 18px; }
     .photo{ width: 96px; height: 128px; }
     h1{ font-size: 1.9rem; }
+  }
+
+  @media print{
+    .wrap{ max-width: none; padding: 0; }
+    .views, .no-print{ display: none; }
+    a{ color: var(--fg); text-decoration: none; }
   }
 </style>
 </head>
@@ -169,7 +178,7 @@
     <span class="hl">Seeking Ph.D. Positions</span>: I expect to graduate in June 2028 and am seeking Ph.D. positions in <b>theoretical computer science</b>, especially in <b>randomized search heuristics</b> and <b>stochastic optimization</b>.
     </p>
     <p>
-    <span class="hl">Collaborations</span>: I am open to collaborations with researchers who have a strong background in probability theory and stochastic processes. If you share similar interests, please feel free to reach out to me via email.
+    <span class="hl">Collaborations</span>: I welcome collaborations on problems involving probability theory, stochastic processes, and rigorous algorithm analysis. If you share similar interests, please feel free to reach out via email.
     </p>
   </section>
 
@@ -190,7 +199,14 @@
 
   <section>
     <h2>Publications</h2>
-    <p class="note">Author names are listed in alphabetical order.</p>
+    <p class="note">Author names are listed in alphabetical order, following the convention in theoretical computer science.</p>
+
+    <h3 class="pub-group">Journal</h3>
+    <div class="pub">
+      <p class="title">Automatic Adaptation of Mutation Rates for Move Acceptance Hyper-Heuristics Using Hypermutations</p>
+      <p class="authors">Pietro S. Oliveto, <b>Mengqing Xu</b></p>
+      <p class="venue">IEEE Transactions on Evolutionary Computation (IEEE TEVC) &middot; <span class="status">2026</span></p>
+    </div>
 
     <h3 class="pub-group">Conference</h3>
     <div class="pub">
@@ -204,13 +220,6 @@
       <p class="authors">Pietro S. Oliveto, Zhenyu Wang, Peizhou Wu, <b>Mengqing Xu</b></p>
       <p class="venue">AAAI &middot; <span class="status">2027 (under review)</span></p>
     </div> -->
-
-    <h3 class="pub-group">Journal</h3>
-    <div class="pub">
-      <p class="title">Automatic Adaptation of Mutation Rates for Move Acceptance Hyper-Heuristics Using Hypermutations</p>
-      <p class="authors">Pietro S. Oliveto, <b>Mengqing Xu</b></p>
-      <p class="venue">IEEE Transactions on Evolutionary Computation (IEEE TEVC) &middot; <span class="status">2026</span></p>
-    </div>
   </section>
 
 
@@ -260,7 +269,7 @@
 
 
   <footer>
-    <p>&copy; 2026 Mengqing Xu &middot; Last updated: November 2026 &middot; <a href="#top">Back to top</a></p>
+    <p>&copy; 2026 Mengqing Xu &middot; Last updated: November 2026<span class="no-print"> &middot; <a href="#top">Back to top</a></span></p>
     <p class="views">Page views: <span class="num" id="viewCount">&mdash;</span></p>
   </footer>
 
